@@ -4,6 +4,7 @@ Servo myServo;
 
 void setup() {
   myServo.attach(18);  // Servo signal to pin 18 (you can change)
+  DELAY (300);
 }
 
 void loop() {
